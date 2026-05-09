@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Nano Dashboard",
+  "description": "Un tableau de bord minimaliste pour utiliser Google Gemini Nano (window.ai) localement dans Chrome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
